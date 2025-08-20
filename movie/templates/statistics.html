@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="card-title mb-0">{{ title }}</h2>
+                </div>
+                <div class="card-body">
+                    <p class="text-muted">{{ description }}</p>
+                    <img src="data:image/png;base64,{{ graphic }}" alt="{{ title }}" class="img-fluid rounded">
+                </div>
+                <div class="card-footer">
+                    <div class="btn-group">
+                        <a href="{% url 'statistics_year' %}" class="btn btn-outline-primary {% if title == 'Movies per Year' %}active{% endif %}">
+                            View by Year
+                        </a>
+                        <a href="{% url 'statistics_genre' %}" class="btn btn-outline-primary {% if title == 'Movies per Genre' %}active{% endif %}">
+                            View by Genre
+                        </a>
+                        <a href="{% url 'home' %}" class="btn btn-outline-secondary">
+                            Back to Home
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock content %}

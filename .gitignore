@@ -1,5 +1,30 @@
+# Django
 *.pyc
 __pycache__/
 db.sqlite3
 media/
 venv/
+.env
+*.log
+*.pot
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual environment
+env/
+venv/
+ENV/
+
+# Database migrations (opcional, algunos prefieren incluirlas)
+# !/movie/migrations/
+# !/news/migrations/

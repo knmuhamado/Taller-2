@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-4">
+    <div class="alert alert-success">
+        <h2>Added {{ email }} to mailing list</h2>
+    </div>
+    <a href="{% url 'home' %}">Home</a>
+</div>
+
+{% endblock content %}
